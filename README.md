@@ -10,7 +10,7 @@ and solving problems through curiosity and experimentation.
 
 ## 🔭 Currently working on
 
-### 🛡️ Cache Sentinel
+### 🛡️ [Cache Sentinel](https://github.com/vvisix/cache-sentinel)
 A lightweight, privacy-first prompt cache monitor
 and recovery advisor for OpenAI Codex.
 
